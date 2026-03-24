@@ -1,0 +1,182 @@
+body {
+    background: #f4f1ee;
+    font-family: Arial;
+}
+ 
+.top-nav {
+    background: #2c2c2c;
+    padding: 15px;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.logo span {
+    display: block;
+    font-size: 12px;
+}
+
+.nav-buttons button {
+    margin-left: 10px;
+}
+ 
+
+.search-bar {
+    background: #cfc3b8;
+    padding: 10px;
+}
+
+.search-bar input {
+    width: 100%;
+    border-radius: 20px;
+    border: none;
+    padding: 8px 15px;
+}
+
+ 
+
+.product-section {
+    margin-top: 40px;
+}
+
+.product-img {
+    width: 100%;
+    height: 400px;
+  background-size: cover;
+    border-radius: 10px;
+}
+
+ 
+
+.img-list {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+.img-list img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.img-list li.active img {
+    border: 2px solid black;
+}
+
+ 
+
+.title-price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ 
+
+.rating {
+    color: orange;
+    margin-bottom: 10px;
+}
+
+ 
+
+.green {
+    color: green;
+}
+
+ 
+
+.size-list {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+}
+
+.size-list li {
+    width: 35px;
+    height: 35px;
+    border: 1px solid black;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.size-list li.active {
+    background: black;
+    color: white;
+}
+ 
+.color {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 10px;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.color.active {
+    border: 2px solid black;
+}
+ 
+
+.buttons {
+    margin-top: 20px;
+}
+
+.cart {
+    background: #d8ccc2;
+    margin-right: 10px;
+}
+
+.buy {
+    background: #2c2c2c;
+    color: white;
+}
+ 
+
+.review-title {
+    margin-top: 40px;
+}
+
+.review-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.slider-dots{
+display:flex;
+justify-content:center;
+gap:12px;
+margin-top:15px;
+}
+
+.dot{
+width:12px;
+height:12px;
+background:#d8ccc2;
+border-radius:50%;
+display:inline-block;
+cursor:pointer;
+transition:0.3s;
+}
+
+.dot.active{
+width:40px;
+border-radius:20px;
+background:#2c2c2c;
+}
